@@ -14,6 +14,6 @@ You can code themes on: CSS, SCSS and CSS3
 
 # Plugins | Code it on NodeJS
 ## How to integrate
-Go to 'main.js' or 'preload.js' file of Dragoncord
+Go to 'preload.js' file of Dragoncord
 
 Add `const you_plugin_name = require('./dcord_node_plugins/you_plugin_name.js');`
