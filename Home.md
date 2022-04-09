@@ -31,7 +31,7 @@ Open shell and run:
 
 # FAQ
 
-## When i running client, i always got error "(node:8808) UnhandledPromiseRejectionWarning: Error: Uncaught Error: An object could not be cloned."
+## (node:8808) UnhandledPromiseRejectionWarning: Error: Uncaught Error: An object could not be cloned.
 This is electron.js bug, that's not my problem, and i don't know how to fix it
 
 ## When i go to other client, plugins and themes unload
