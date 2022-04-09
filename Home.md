@@ -28,3 +28,14 @@ Open shell and run:
 ``npm run dragoncord:start`` (Run dragoncord)
 
 ``npm run dragoncord:plug`` or ``npm run dragoncord:unplug`` currently not working and not supported
+
+# FAQ
+
+## When i running client, i always got error "(node:8808) UnhandledPromiseRejectionWarning: Error: Uncaught Error: An object could not be cloned."
+This is electron.js bug, that's not my problem, and i don't know how to fix it
+
+## When i go to other client, plugins and themes unload
+It's fixed in build 09.04.2022. Just go to Dragoncord context menu > Reload plugins/themes or click Alt + Shift + Z
+
+## Project supported on Linux and macOS?
+Of course! The project works on both macOS and linux, although not particularly well
