@@ -8,7 +8,7 @@ After, find all links
 
 Open this links in you browser
 
-Ctrl+A and Ctrl+Z
+Ctrl+A and Ctrl+C
 
 Check in link name of file
 
