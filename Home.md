@@ -12,6 +12,7 @@ Currently (08.04.2022) project in development
  - Tray
  - Error handling (Beta)
  - Choosing versions of Discord (Stable, PTB or Canary) (Default PTB)
+ - Hot keys
 
 # Installing and Running
 You need install [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/en/download/)
