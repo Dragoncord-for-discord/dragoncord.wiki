@@ -1,4 +1,4 @@
-# Dragoncord supporting themes on other clients?
+# Dragoncord supporting themes from other clients?
 Of course! But before you need make some things
 
 ## How to install theme from other client to Dragoncord
@@ -17,3 +17,6 @@ Create file with same name
 Ctrl+V and Ctrl+S
 
 Done!
+
+# Dragoncord supporting plugins from other clients?
+Currently, **No**, because i'm need integrate [Powercord](https://github.com/powercord-org/powercord)/[Better Discord](https://github.com/BetterDiscord/BetterDiscord) API to start plugins works property
