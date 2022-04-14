@@ -1,7 +1,7 @@
 # Dragoncord supporting themes on other clients?
 Of course! But before you need make some things
 
-## How to install theme for other client
+## How to install theme from other client to Dragoncord
 Open theme in any text editor
 
 After, find all links
