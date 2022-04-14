@@ -40,6 +40,9 @@ It's fixed in build 09.04.2022. Just go to Dragoncord context menu > Reload plug
 ## Project supported on Linux and macOS?
 Of course! The project works on both macOS and linux, although not particularly well
 
-## Dragoncord supports themes from Powercord/Better Discord
+## I can run Dragoncord on Windows XP?
+Very hard question, i don't checked it
+
+## Dragoncord supports themes from Powercord/Better Discord?
 Yes, but before you need make some things
 Check "Compatibility with other clients"
