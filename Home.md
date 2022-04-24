@@ -11,7 +11,7 @@ Currently (08.04.2022) project in development
  - Save mode
  - Tray
  - Error handling (Beta)
- - Choosing versions of Discord (Stable, PTB or Canary) (Default PTB)
+ - Choosing versions of Discord (Stable, PTB or Canary) (Default PTB) (or you custom endpoint)
  - Hot keys
 
 # Installing and Running
