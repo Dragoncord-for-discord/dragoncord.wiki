@@ -25,9 +25,9 @@ Open shell and run:
 
 ``npm i``
 
-``npm run dragoncord:start`` (Run dragoncord)
+``npm run start`` (Run dragoncord)
 
-``npm run dragoncord:plug`` or ``npm run dragoncord:unplug`` currently not working and not supported
+``npm run plug`` or ``npm run unplug`` currently not working and not supported
 
 # FAQ
 
