@@ -19,6 +19,9 @@ You need install [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/en
 
 Open shell and run:
 
+One command version (Windows):
+``git clone https://github.com/Dragoncord-for-discord/dragoncord & cd dragoncord & npm i & npm run start``
+
 ``git clone https://github.com/Dragoncord-for-discord/dragoncord``
 
 ``cd dragoncord``
