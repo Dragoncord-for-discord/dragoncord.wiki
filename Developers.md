@@ -10,4 +10,13 @@ You can code themes on: CSS, SCSS and CSS3
  - /themes/your_theme_name/main.css
 
 # API
-Coming soon :)
+## README (WARNING)
+The API is still incomplete and unstable
+Get ready for bugs and many other problems
+
+## DragoncordAPI (Class)
+### Methods
+#### injectCSS
+DragoncordAPI.injectCSS(styleString: String);
+
+Injecting CSS
