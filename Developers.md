@@ -21,3 +21,18 @@ Get ready for bugs and many other problems
 DragoncordAPI.injectCSS(styleString: String);
 
 Injecting CSS
+
+#### setSplashTipTitle
+DragoncordAPI.setSplashTipTitle(tipTitleString: String);
+
+Set tip title
+
+#### setSplashTip
+DragoncordAPI.setSplashTip(tipString: String);
+
+Set tip info
+
+#### showNotification
+DragoncordAPI.showNotification(html);
+
+Show notification in-app
