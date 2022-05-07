@@ -33,6 +33,6 @@ DragoncordAPI.setSplashTip(tipString: String);
 Set tip info
 
 #### showNotification
-DragoncordAPI.showNotification(html);
+DragoncordAPI.showNotification(html: string);
 
 Show notification in-app
