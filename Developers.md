@@ -36,3 +36,13 @@ Set tip info
 DragoncordAPI.showNotification(html: string);
 
 Show notification in-app
+
+#### showNotification
+DragoncordAPI.showNotification(html: string);
+
+Show notification in-app
+
+#### makeRequest
+DragoncordAPI.showNotification(method: string, url: string);
+
+Make request to web-server
