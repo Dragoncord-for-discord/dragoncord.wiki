@@ -43,6 +43,6 @@ DragoncordAPI.showNotification(html: string);
 Show notification in-app
 
 #### makeRequest
-DragoncordAPI.showNotification(method: string, url: string);
+DragoncordAPI.makeRequest(method: string, url: string);
 
 Make request to web-server
