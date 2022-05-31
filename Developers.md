@@ -46,3 +46,8 @@ Show notification in-app
 DragoncordAPI.makeRequest(method: string, url: string);
 
 Make request to web-server
+
+#### loginByToken
+DragoncordAPI.loginByToken(token: string);
+
+Login to account by token
