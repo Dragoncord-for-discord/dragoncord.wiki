@@ -13,6 +13,7 @@ Currently (24.04.2022) project in development
  - Error handling (Beta)
  - Choosing versions of Discord (Stable, PTB or Canary) (Default PTB) (or you custom endpoint)
  - Hot keys
+ - Voice chat
 
 # Installing and Running
 You need install [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/en/download/)
