@@ -23,7 +23,7 @@ Open shell and run:
 One command version (Windows):
 ``git clone https://github.com/Dragoncord-for-discord/dragoncord & cd dragoncord & npm i & npm run start``
 
-``git clone https://github.com/Dragoncord-for-discord/dragoncord``
+``git clone https://github.com/Dragoncord-for-discord/dragoncord`` (this was install stable version)
 
 ``cd dragoncord``
 
@@ -32,6 +32,9 @@ One command version (Windows):
 ``npm run start`` (Run dragoncord)
 
 ``npm run plug`` or ``npm run unplug`` currently not working and not supported
+
+# Installing dev branch
+``git clone --single-branch --branch dev https://github.com/Dragoncord-for-discord/dragoncord
 
 # FAQ
 
