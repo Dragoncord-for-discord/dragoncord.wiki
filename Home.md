@@ -34,7 +34,7 @@ One command version (Windows):
 ``npm run plug`` or ``npm run unplug`` currently not working and not supported
 
 # Installing dev branch
-``git clone --single-branch --branch dev https://github.com/Dragoncord-for-discord/dragoncord
+``git clone --single-branch --branch dev https://github.com/Dragoncord-for-discord/dragoncord``
 
 # FAQ
 
