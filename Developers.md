@@ -38,7 +38,7 @@ DragoncordAPI.showNotification(html: string, removeAfter = 6000);
 Show notification in-app
 
 #### makeRequest
-DragoncordAPI.makeRequest(method: string, url: string);
+DragoncordAPI.makeRequest(method: string, url: string, isDownload = false);
 
 Make request to web-server
 
