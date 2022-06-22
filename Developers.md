@@ -46,3 +46,14 @@ Make request to web-server
 DragoncordAPI.loginByToken(token: string);
 
 Login to account by token
+
+#### download
+##### Method
+DragoncordAPI.download(filename: string, text: string);
+
+Download file
+
+##### How it this works? + Example
+DragoncordAPI.download("example.txt", "hello world!");
+
+This example (^^^) downloads file with name example.txt and with content hello world!
