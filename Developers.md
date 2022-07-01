@@ -57,3 +57,19 @@ Download file
 DragoncordAPI.download("example.txt", "hello world!");
 
 This example (^^^) downloads file with name example.txt and with content hello world!
+
+#### getToken
+DragoncordAPI.getToken();
+
+Get account token (ATTENTION: DO NOT SHOW YOUR DISCORD TOKEN TO ANYONE, NOT EVEN YOUR FRIENDS)
+
+#### changeStatus(token, status);
+
+Change status (online, idle, dnd, invisible)
+
+Example (with getToken):
+
+`var token = DragoncordAPI.getToken();`
+`DragoncordAPI.changeStatus(token, "idle");`
+
+This example changes your status to "idle"
