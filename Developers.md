@@ -70,6 +70,7 @@ Change status (online, idle, dnd, invisible)
 Example (with getToken):
 
 `var token = DragoncordAPI.getToken();`
+
 `DragoncordAPI.changeStatus(token, "idle");`
 
 This example changes your status to "idle"
