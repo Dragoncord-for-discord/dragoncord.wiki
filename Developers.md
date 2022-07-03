@@ -63,7 +63,8 @@ DragoncordAPI.getToken();
 
 Get account token (ATTENTION: DO NOT SHOW YOUR DISCORD TOKEN TO ANYONE, NOT EVEN YOUR FRIENDS)
 
-#### changeStatus(token, status);
+#### changeStatus
+changeStatus(token, status);
 
 Change status (online, idle, dnd, invisible)
 
