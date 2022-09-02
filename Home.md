@@ -6,6 +6,7 @@ Dragoncord is [Webcord](https://github.com/SpacingBat3/WebCord) + [Better Discor
 This is lightweight Discord client focused on security and performance.
 
 Currently (21.06.2022) project in development
+UPD: Currently (02.09.2022) project in release
 
 # Features
  - Themes load
