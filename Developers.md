@@ -75,3 +75,9 @@ Example (with getToken):
 `DragoncordAPI.changeStatus(token, "idle");`
 
 This example changes your status to "idle"
+
+#### getModule(n);
+
+Get Discord module
+
+Can be used for plugin developers
