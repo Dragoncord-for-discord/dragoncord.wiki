@@ -10,6 +10,7 @@ You can code themes on: CSS, SCSS and CSS3
  - /themes/your_theme_name/main.css
 
 # API
+## ❌ | Dragoncord API v1 is obsolete! Do not develop plugins until we have created the Dragoncord API v2.
 ## README (WARNING)
 The API is still incomplete and unstable
 
